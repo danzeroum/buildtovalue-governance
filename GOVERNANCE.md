@@ -691,7 +691,7 @@ Open Source Initiative for licensing guidance
 Signatures
 Adopted by:
 
-Daniel Lau Pereira Soares, BDFL
+Daniel Zero (@danzeroum), BDFL
 Date: December 26, 2025
 GitHub: @danzeroum
 
